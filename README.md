@@ -46,6 +46,11 @@ Un serveur tombe en panne. Dans ce prototype Next.js, on peut reproduire ce scé
 
 [Explorer le dépôt](https://github.com/naotoHDD/cloudops-alertes-front) · [Voir le composant du tableau d’alertes](https://github.com/naotoHDD/cloudops-alertes-front/blob/main/src/components/TableauAlertes.tsx)
 
+### 🛒 E-commerce DevOps
+Projet consacré au DevOps dans le contexte d’une boutique en ligne.
+
+[Voir le dépôt E-commerce DevOps](https://github.com/naotoHDD/ecommerce-devops)
+
 ### 🎵 Lecteur musical JavaFX
 Sur ce projet d’équipe, ma partie était l’interface : thème rouge et noir, barre latérale, navigation entre les pages et égaliseur animé.
 
