@@ -41,6 +41,11 @@ Une personne perd ses clés, une autre les retrouve. Comment rapprocher leurs an
 
 [Explorer le dépôt](https://github.com/naotoHDD/campus-lost-found) · [Lire le pipeline Jenkins](https://github.com/naotoHDD/campus-lost-found/blob/main/Jenkinsfile) · [Voir le rapport de build par e-mail](https://github.com/naotoHDD/campus-lost-found/pull/3)
 
+### 🏜️ NAMIB ATLAS
+Pour la Nuit de l’Info, j’ai imaginé le poste de conduite d’un 4×4 en expédition dans le désert du Namib. Depuis le siège du conducteur, on peut préparer le départ avec la check-list, ouvrir la carte sur la tablette centrale et surveiller le vent ou la consommation d’eau au tableau de bord.
+
+[Prendre place dans le cockpit →](https://namib-atlas.vercel.app/)
+
 ### 🟪 CloudOps Manager
 Un serveur tombe en panne. Dans ce prototype Next.js, on peut reproduire ce scénario, filtrer les alertes par serveur puis faire passer un incident de **nouveau** à **en cours**, puis **résolu**. Son historique reste consultable dans le navigateur.
 
