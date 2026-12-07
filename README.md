@@ -1,13 +1,17 @@
-# Mohamed Moncef Barcous
+<img src="https://raw.githubusercontent.com/naotoHDD/naotoHDD/main/assets/profile-banner.svg" width="100%" alt="Mohamed Moncef Barcous — Développement web et DevOps" />
 
-Bienvenue sur mon GitHub 👋 Je développe des applications web et je m’intéresse à ce qui se passe après l’écriture du code : lancer les services ensemble, automatiser les tâches répétitives et suivre les incidents.
+Je développe des applications web et je m’intéresse à ce qui se passe après l’écriture du code. Comment lancer tous les services ensemble, automatiser une tâche ou suivre un incident jusqu’à sa résolution ?
 
-## Deux projets à découvrir
+## Projets à découvrir
 
-### [Lost & Found Tunisia](https://github.com/naotoHDD/campus-lost-found)
+### 🟦 [Lost & Found Tunisia](https://github.com/naotoHDD/campus-lost-found)
 
-Comment retrouver le propriétaire d’un objet trouvé ? L’application permet de publier et de rechercher des annonces en Tunisie. Un workflow n8n suggère des correspondances entre objets perdus et trouvés. Docker permet de lancer ensemble l’interface Angular, l’API NestJS et la base PostgreSQL.
+Un objet perdu, une annonce trouvée. L’application permet de publier et de rechercher des annonces en Tunisie. Un workflow n8n suggère des correspondances entre elles, et Docker lance ensemble l’interface, l’API et la base de données.
 
-### [CloudOps Manager · Alertes et incidents](https://github.com/naotoHDD/cloudops-alertes-front)
+`Angular` · `NestJS` · `PostgreSQL` · `Docker` · `n8n`
 
-Un prototype interactif pour explorer le traitement d’un incident. L’interface Next.js affiche des alertes et permet de suivre des incidents simulés, sans avoir besoin de connecter une infrastructure réelle.
+### 🟪 [CloudOps Manager](https://github.com/naotoHDD/cloudops-alertes-front)
+
+Une interface pour passer d’une alerte au suivi d’un incident. Le prototype utilise des incidents simulés pour explorer ce parcours.
+
+`Next.js` · `TypeScript`
