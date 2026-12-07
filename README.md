@@ -1,26 +1,33 @@
 <img src="https://raw.githubusercontent.com/naotoHDD/naotoHDD/main/assets/profile-banner.svg" width="100%" alt="Mohamed Moncef Barcous — Développement web et DevOps" />
 
-<p align="center"><a href="#parcours">À propos</a>　·　<a href="#stack">Tech stack</a>　·　<a href="#projets">Projets</a>　·　<a href="#activite">Activité GitHub</a></p>
+<p align="center"><a href="#parcours">À propos</a>　·　<a href="#skills">Compétences</a>　·　<a href="#stack">Tech stack</a>　·　<a href="#projets">Projets</a>　·　<a href="#activite">Activité GitHub</a>　·　<a href="#contact">Contact</a></p>
 
 <a name="parcours"></a>
 ## 👋 À propos de moi
 
 Moi, c’est **Mohamed Moncef Barcous**. J’aime suivre une application de bout en bout, de l’écran que voit l’utilisateur jusqu’au mail que reçoit l’équipe après un déploiement.
 
-- 🧩 **Côté développement**, je relie les interfaces aux API. Sur Lost & Found Tunisia, une annonce publiée dans Angular peut déclencher une recherche de correspondances avec n8n.
-- ⚙️ **Côté DevOps**, je travaille sur la chaîne de livraison. Mon pipeline Jenkins teste le frontend et le backend, déploie sur une VM et vérifie la santé de l’application.
-- 🛰️ **Côté exploitation**, j’explore la gestion des incidents. Dans CloudOps Manager, on peut simuler un serveur hors ligne, prendre en charge l’alerte et suivre sa résolution.
+<a name="skills"></a>
+## 🎯 Mes compétences en pratique
+
+| Domaine | Ce que je sais faire | Exemple |
+| --- | --- | --- |
+| Développement full stack | Relier une interface Angular à une API NestJS et stocker les annonces dans PostgreSQL avec Prisma. | [Lost & Found Tunisia](https://github.com/naotoHDD/campus-lost-found) |
+| Tests et déploiement | Tester le frontend et l’API, lancer une base temporaire pour les tests d’intégration, déployer sur une VM puis vérifier la santé du service. | [Pipeline Jenkins](https://github.com/naotoHDD/campus-lost-found/blob/main/Jenkinsfile) |
+| Automatisation | Déclencher un workflow n8n pour suggérer des correspondances entre annonces d’objets perdus et trouvés. | [Workflow du projet](https://github.com/naotoHDD/campus-lost-found#readme) |
+| Interfaces de suivi | Afficher des alertes, les filtrer par serveur et suivre les changements d’état d’un incident simulé. | [CloudOps Manager](https://github.com/naotoHDD/cloudops-alertes-front) |
+| Interfaces desktop | Concevoir la navigation, le thème et les animations d’un lecteur musical en équipe avec JavaFX et Scene Builder. | [Ma contribution au projet Java](https://github.com/naotoHDD/Projet_Java_Final#readme) |
 
 <a name="stack"></a>
 ## 🛠️ Tech stack
 
 **Langages et données**
 
-![TypeScript](https://img.shields.io/badge/TypeScript-265E98?style=for-the-badge&logo=typescript&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-385379?style=for-the-badge&logo=postgresql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-345B72?style=for-the-badge&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-364463?style=for-the-badge&logo=prisma&logoColor=white)
+![Java](https://img.shields.io/badge/Java-A75020?style=for-the-badge&logo=openjdk&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-55418E?style=for-the-badge&logo=css&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-265E98?style=for-the-badge&logo=typescript&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-385379?style=for-the-badge&logo=postgresql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-345B72?style=for-the-badge&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-364463?style=for-the-badge&logo=prisma&logoColor=white)
 
 **Interfaces et API**
 
-![Angular](https://img.shields.io/badge/Angular-AB204E?style=for-the-badge&logo=angular&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-212635?style=for-the-badge&logo=nextdotjs&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-AA304A?style=for-the-badge&logo=nestjs&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-35673A?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![JavaFX](https://img.shields.io/badge/JavaFX-465E87?style=for-the-badge&logo=openjdk&logoColor=white) ![Angular](https://img.shields.io/badge/Angular-AB204E?style=for-the-badge&logo=angular&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-212635?style=for-the-badge&logo=nextdotjs&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-AA304A?style=for-the-badge&logo=nestjs&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-35673A?style=for-the-badge&logo=nodedotjs&logoColor=white)
 
 **Automatisation et livraison**
 
@@ -39,9 +46,27 @@ Un serveur tombe en panne. Dans ce prototype Next.js, on peut reproduire ce scé
 
 [Explorer le dépôt](https://github.com/naotoHDD/cloudops-alertes-front) · [Voir le composant du tableau d’alertes](https://github.com/naotoHDD/cloudops-alertes-front/blob/main/src/components/TableauAlertes.tsx)
 
+### 🎵 Lecteur musical JavaFX
+Sur ce projet d’équipe, ma partie était l’interface : thème rouge et noir, barre latérale, navigation entre les pages et égaliseur animé.
+
+[Découvrir la répartition des rôles](https://github.com/naotoHDD/Projet_Java_Final#readme)
+
 <a name="activite"></a>
 ## 📊 Activité GitHub
 
-<img src="https://raw.githubusercontent.com/naotoHDD/naotoHDD/main/assets/activity.svg" width="100%" alt="10 dépôts publics, 3 pull requests publiques fusionnées et 2 projets épinglés au 7 décembre 2026" />
+<p align="center">
+<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=naotoHDD&amp;theme=tokyonight" alt="Vue d’ensemble des contributions de naotoHDD" /><br/>
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=naotoHDD&amp;theme=tokyonight" alt="Répartition des dépôts par langage" />
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=naotoHDD&amp;theme=tokyonight" alt="Langages les plus présents dans les commits" /><br/>
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=naotoHDD&amp;theme=tokyonight" alt="Statistiques GitHub de naotoHDD" />
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=naotoHDD&amp;theme=tokyonight&amp;utcOffset=0" alt="Répartition horaire des commits en UTC" />
+</p>
 
-*Instantané du 7 décembre 2026.* [Dépôts publics](https://github.com/naotoHDD?tab=repositories&type=public) · [Pull requests publiques fusionnées](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3AnaotoHDD&type=pullrequests)
+[Dépôts publics](https://github.com/naotoHDD?tab=repositories&type=public) · [Pull requests fusionnées](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3AnaotoHDD&type=pullrequests)
+
+<a name="contact"></a>
+## 💬 Échanger sur un projet
+
+Une idée pour mieux rapprocher deux annonces ? Un scénario d’incident à simuler ? Les tickets des projets sont ouverts aux suggestions.
+
+[Lost & Found Tunisia · Issues](https://github.com/naotoHDD/campus-lost-found/issues)　·　[CloudOps Manager · Issues](https://github.com/naotoHDD/cloudops-alertes-front/issues)
